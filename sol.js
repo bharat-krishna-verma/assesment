@@ -46,8 +46,8 @@ function lagrangeInterpolation(points, x) {
 }
 const secret_c = lagrangeInterpolation(points, BigInt(0));
 
-console.log("Decoded points (x, y):");
-points.forEach(p => {
-  console.log(`x: ${p.x.toString()}, y: ${p.y.toString()}`);
-});
+// console.log("Decoded points (x, y):");
+// points.forEach(p => {
+//   console.log(`x: ${p.x.toString()}, y: ${p.y.toString()}`);
+// });
 console.log("Secret constant term c =", secret_c.toString());
